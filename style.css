@@ -1,0 +1,20 @@
+body { font-family: sans-serif; background-color: #f4f7f6; display: flex; justify-content: center; padding-top: 50px; }
+.container { background: white; padding: 30px; border-radius: 12px; box-shadow: 0 4px 20px rgba(0,0,0,0.1); width: 100%; max-width: 600px; }
+h1 { text-align: center; font-size: 2.5rem; margin-bottom: 20px; }
+hr { border: 0; border-top: 1px solid #eee; margin-bottom: 20px; }
+
+.filter-section { display: flex; gap: 15px; margin-bottom: 20px; }
+select, button { padding: 12px; border-radius: 6px; border: 1px solid #ccc; font-size: 1rem; }
+select { flex: 2; background: #fff; cursor: pointer; }
+button { flex: 3; background-color: #5cb85c; color: white; border: none; cursor: pointer; font-weight: bold; }
+button:hover { background-color: #4cae4c; }
+
+.card { border: 1px solid #ddd; padding: 20px; border-radius: 8px; margin-top: 20px; background: #fff; }
+.badge { background: #5bc0de; color: white; padding: 4px 10px; border-radius: 4px; font-size: 0.8rem; }
+.error { background: #f2dede; color: #a94442; padding: 15px; border-radius: 6px; margin-top: 20px; border: 1px solid #ebccd1; }
+.loading { text-align: center; color: #666; padding: 10px; }
+.hidden { display: none !important; }
+
+.history { margin-top: 30px; }
+.history ul { list-style: none; padding: 0; }
+.history li { background: #f9f9f9; padding: 10px; border-bottom: 1px solid #eee; }

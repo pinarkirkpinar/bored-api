@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aktivite Öneri Sistemi</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>Aktivite Öneri Sistemi</h1>
+        <hr>
+
+        <div class="filter-section">
+            <select id="typeSelect">
+                <option value="">Rastgele</option>
+                <option value="education">Eğitim</option>
+                <option value="recreational">Eğlence</option>
+                <option value="social">Sosyal</option>
+                <option value="diy">Kendin Yap</option>
+                <option value="cooking">Yemek</option>
+                <option value="relaxation">Dinlenme</option>
+                <option value="music">Müzik</option>
+            </select>
+            <button id="refreshBtn">Yeni Aktivite Getir</button>
+        </div>
+
+        <div id="errorBox" class="error hidden"></div>
+        <div id="loadingBox" class="loading hidden">Yükleniyor...</div>
+
+        <div id="activityCard" class="card hidden">
+            <span id="cardType" class="badge"></span>
+            <h2 id="cardActivity"></h2>
+            <div class="card-meta">
+                <p><strong>Katılımcı:</strong> <span id="cardParticipants"></span></p>
+                <p><strong>Fiyat Durumu:</strong> <span id="cardPrice"></span></p>
+            </div>
+            
+            <button id="detailBtn">Detayları Göster</button>
+            <div id="extraDetails" class="hidden">
+                <hr>
+                <p><strong>Veri Anahtarı (Key):</strong> <span id="detailKey"></span></p>
+                <p><strong>Bağlantı:</strong> <span id="detailLink"></span></p>
+            </div>
+        </div>
+
+        <div class="history">
+            <h3>Son Önerilenler</h3>
+            <ul id="historyList"></ul>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
